@@ -11,7 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "discord.js": "^14.24.2"
-  },
-  "devDependencies": {}
+    "discord.js": "^14.24.2",
+    "instagram-web-api": "^2.2.2"
+  }
 }
